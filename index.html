@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="de-CH">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,follow">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="refresh" content="8;url=https://www.svvolketswil.ch/">
+<title>Neue Webadresse – SV Volketswil</title>
+<style>
+body{margin:0;background:#256AAB;color:white;text-align:center;font:11pt/1.55 Arial,sans-serif}
+main{max-width:32em;margin:auto;padding:clamp(28px,8vh,84px) 18px 32px}
+img{display:block;width:min(170px,42vw);height:auto;margin:0 auto 2em}
+h1{font-size:inherit;margin:0 0 .65em}
+p{margin:.6em 0}
+a{display:inline-flex;align-items:center;gap:1em;background:white;color:#19578e;padding:.8em 1.4em;margin:1em 0;border-radius:6px;font-weight:bold;text-decoration:none}
+a:hover{text-decoration:underline}
+a:focus-visible{outline:3px solid white;outline-offset:5px}
+small{display:block;font-size:inherit}
+</style>
+</head>
+<body>
+<main>
+<img src="logo.png" width="2048" height="1714" alt="SV Volketswil – seit 1864">
+<h1>Unsere Webadresse hat sich geändert</h1>
+<p>Aus sv-volketswil.ch wird <strong>svvolketswil.ch</strong>.<br>Der Bindestrich fällt weg.</p>
+<a href="https://www.svvolketswil.ch/">www.svvolketswil.ch <span aria-hidden="true">→</span></a>
+<small>Du wirst in <span id="zeit">8 Sekunden</span> automatisch weitergeleitet.</small>
+</main>
+<script>
+let s = 8;
+const timer = setInterval(() => {
+  s--;
+  document.getElementById("zeit").textContent = s === 1 ? "1 Sekunde" : s + " Sekunden";
+  if (!s) clearInterval(timer);
+}, 1000);
+</script>
+</body>
+</html>
